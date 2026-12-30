@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Extract Readable Text",
+  "version": "1.0",
+  "description": "Right-click any tab or press Alt+Shift+E to save readable text.",
+  "permissions": ["contextMenus", "activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "extract-text": {
+      "suggested_key": {
+        "default": "Alt+Shift+E"
+      },
+      "description": "Extract readable text from current tab"
+    }
+  }
+}
